@@ -1,0 +1,31 @@
+functionsDirectory = "C:\\Users\\museyib\\IdeaProjects\\messager\\web-client\\netlify\\functions"
+functionsDirectoryOrigin = "ui"
+plugins = []
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\museyib\\IdeaProjects\\messager\\web-client\\build\\client"
+publishOrigin = "ui"
+commandOrigin = "ui"
+base = "C:\\Users\\museyib\\IdeaProjects\\messager\\web-client"
+command = "npm run build"
+functions = "C:\\Users\\museyib\\IdeaProjects\\messager\\web-client\\netlify\\functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
