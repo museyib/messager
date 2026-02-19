@@ -7,6 +7,7 @@ public class AppUtils {
         while (throwable.getCause() != null) {
             throwable = throwable.getCause();
         }
+
         message = throwable.toString();
 
         return message;

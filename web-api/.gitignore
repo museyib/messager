@@ -33,4 +33,3 @@ build/
 .vscode/
 /data/messager.mv.db
 /data/messager.trace.db
-/.env
